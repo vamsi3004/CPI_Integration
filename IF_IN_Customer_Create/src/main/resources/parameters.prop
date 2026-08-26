@@ -1,0 +1,5 @@
+#Wed Aug 26 14:19:26 UTC 2026
+Custom_ID=//customerId
+EnableLogging=true
+SAP_ApplicationID=CUST-${property.Custom_ID}
+correlation=CUST-${property.Custom_ID}
